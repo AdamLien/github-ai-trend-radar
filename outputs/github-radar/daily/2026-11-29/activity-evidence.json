@@ -1,0 +1,495 @@
+{
+  "observed_at": "2026-11-29T16:12:26.227977+00:00",
+  "repos": {
+    "elementalsouls/Claude-BugHunter": {
+      "recent_updated_items": [
+        {
+          "number": 312,
+          "html_url": "https://github.com/elementalsouls/Claude-BugHunter/issues/312",
+          "state": "open",
+          "updated_at": "2026-11-29T15:31:17Z",
+          "created_at": "2026-11-29T00:02:33Z",
+          "is_pull_request": false,
+          "comments": 1
+        },
+        {
+          "number": 315,
+          "html_url": "https://github.com/elementalsouls/Claude-BugHunter/pull/315",
+          "state": "open",
+          "updated_at": "2026-11-29T13:30:53Z",
+          "created_at": "2026-11-29T13:30:52Z",
+          "is_pull_request": true,
+          "comments": 0
+        },
+        {
+          "number": 314,
+          "html_url": "https://github.com/elementalsouls/Claude-BugHunter/pull/314",
+          "state": "open",
+          "updated_at": "2026-11-29T13:13:42Z",
+          "created_at": "2026-11-29T13:13:42Z",
+          "is_pull_request": true,
+          "comments": 0
+        },
+        {
+          "number": 311,
+          "html_url": "https://github.com/elementalsouls/Claude-BugHunter/pull/311",
+          "state": "open",
+          "updated_at": "2026-11-29T10:20:04Z",
+          "created_at": "2026-11-29T00:00:56Z",
+          "is_pull_request": true,
+          "comments": 0
+        },
+        {
+          "number": 313,
+          "html_url": "https://github.com/elementalsouls/Claude-BugHunter/pull/313",
+          "state": "open",
+          "updated_at": "2026-11-29T09:15:02Z",
+          "created_at": "2026-11-29T09:15:01Z",
+          "is_pull_request": true,
+          "comments": 0
+        }
+      ]
+    },
+    "obra/superpowers": {
+      "recent_updated_items": [
+        {
+          "number": 2358,
+          "html_url": "https://github.com/obra/superpowers/pull/2358",
+          "state": "open",
+          "updated_at": "2026-11-29T11:42:57Z",
+          "created_at": "2026-09-21T13:09:02Z",
+          "is_pull_request": true,
+          "comments": 3
+        },
+        {
+          "number": 2359,
+          "html_url": "https://github.com/obra/superpowers/pull/2359",
+          "state": "open",
+          "updated_at": "2026-11-29T11:07:45Z",
+          "created_at": "2026-09-21T13:09:05Z",
+          "is_pull_request": true,
+          "comments": 2
+        },
+        {
+          "number": 2390,
+          "html_url": "https://github.com/obra/superpowers/pull/2390",
+          "state": "open",
+          "updated_at": "2026-11-29T11:07:44Z",
+          "created_at": "2026-09-26T18:55:49Z",
+          "is_pull_request": true,
+          "comments": 0
+        },
+        {
+          "number": 2387,
+          "html_url": "https://github.com/obra/superpowers/pull/2387",
+          "state": "open",
+          "updated_at": "2026-11-29T11:07:42Z",
+          "created_at": "2026-09-26T02:57:56Z",
+          "is_pull_request": true,
+          "comments": 1
+        },
+        {
+          "number": 2758,
+          "html_url": "https://github.com/obra/superpowers/issues/2758",
+          "state": "open",
+          "updated_at": "2026-11-29T07:02:02Z",
+          "created_at": "2026-11-29T07:02:02Z",
+          "is_pull_request": false,
+          "comments": 0
+        }
+      ]
+    },
+    "HKUDS/CLI-Anything": {
+      "recent_updated_items": [
+        {
+          "number": 671,
+          "html_url": "https://github.com/HKUDS/CLI-Anything/pull/671",
+          "state": "open",
+          "updated_at": "2026-11-29T11:11:46Z",
+          "created_at": "2026-11-19T16:05:05Z",
+          "is_pull_request": true,
+          "comments": 3
+        },
+        {
+          "number": 753,
+          "html_url": "https://github.com/HKUDS/CLI-Anything/pull/753",
+          "state": "closed",
+          "updated_at": "2026-11-29T10:01:13Z",
+          "created_at": "2026-11-29T09:29:16Z",
+          "is_pull_request": true,
+          "comments": 3
+        },
+        {
+          "number": 324,
+          "html_url": "https://github.com/HKUDS/CLI-Anything/pull/324",
+          "state": "closed",
+          "updated_at": "2026-11-29T09:13:34Z",
+          "created_at": "2026-06-01T06:24:11Z",
+          "is_pull_request": true,
+          "comments": 2
+        },
+        {
+          "number": 633,
+          "html_url": "https://github.com/HKUDS/CLI-Anything/pull/633",
+          "state": "open",
+          "updated_at": "2026-11-28T21:49:43Z",
+          "created_at": "2026-10-29T19:08:13Z",
+          "is_pull_request": true,
+          "comments": 2
+        },
+        {
+          "number": 752,
+          "html_url": "https://github.com/HKUDS/CLI-Anything/pull/752",
+          "state": "open",
+          "updated_at": "2026-11-28T19:16:42Z",
+          "created_at": "2026-11-28T19:14:20Z",
+          "is_pull_request": true,
+          "comments": 1
+        }
+      ]
+    },
+    "firecrawl/firecrawl": {
+      "recent_updated_items": [
+        {
+          "number": 5602,
+          "html_url": "https://github.com/firecrawl/firecrawl/pull/5602",
+          "state": "open",
+          "updated_at": "2026-11-29T15:30:06Z",
+          "created_at": "2026-11-06T14:33:03Z",
+          "is_pull_request": true,
+          "comments": 1
+        },
+        {
+          "number": 5530,
+          "html_url": "https://github.com/firecrawl/firecrawl/pull/5530",
+          "state": "open",
+          "updated_at": "2026-11-29T14:48:04Z",
+          "created_at": "2026-11-02T11:55:40Z",
+          "is_pull_request": true,
+          "comments": 1
+        },
+        {
+          "number": 6135,
+          "html_url": "https://github.com/firecrawl/firecrawl/pull/6135",
+          "state": "open",
+          "updated_at": "2026-11-29T12:58:09Z",
+          "created_at": "2026-11-29T12:24:31Z",
+          "is_pull_request": true,
+          "comments": 2
+        },
+        {
+          "number": 3818,
+          "html_url": "https://github.com/firecrawl/firecrawl/pull/3818",
+          "state": "closed",
+          "updated_at": "2026-11-29T12:37:14Z",
+          "created_at": "2026-06-17T17:02:22Z",
+          "is_pull_request": true,
+          "comments": 1
+        },
+        {
+          "number": 3819,
+          "html_url": "https://github.com/firecrawl/firecrawl/pull/3819",
+          "state": "closed",
+          "updated_at": "2026-11-29T12:21:12Z",
+          "created_at": "2026-06-17T20:01:08Z",
+          "is_pull_request": true,
+          "comments": 1
+        }
+      ]
+    },
+    "cathrynlavery/diagram-design": {
+      "recent_updated_items": [
+        {
+          "number": 556,
+          "html_url": "https://github.com/cathrynlavery/diagram-design/issues/556",
+          "state": "open",
+          "updated_at": "2026-11-29T14:17:02Z",
+          "created_at": "2026-11-28T12:16:50Z",
+          "is_pull_request": false,
+          "comments": 1
+        },
+        {
+          "number": 190,
+          "html_url": "https://github.com/cathrynlavery/diagram-design/pull/190",
+          "state": "open",
+          "updated_at": "2026-11-29T10:08:38Z",
+          "created_at": "2026-09-06T15:46:22Z",
+          "is_pull_request": true,
+          "comments": 13
+        },
+        {
+          "number": 558,
+          "html_url": "https://github.com/cathrynlavery/diagram-design/pull/558",
+          "state": "open",
+          "updated_at": "2026-11-29T10:01:15Z",
+          "created_at": "2026-11-29T09:49:35Z",
+          "is_pull_request": true,
+          "comments": 2
+        },
+        {
+          "number": 557,
+          "html_url": "https://github.com/cathrynlavery/diagram-design/pull/557",
+          "state": "closed",
+          "updated_at": "2026-11-28T15:55:58Z",
+          "created_at": "2026-11-28T15:50:30Z",
+          "is_pull_request": true,
+          "comments": 0
+        },
+        {
+          "number": 555,
+          "html_url": "https://github.com/cathrynlavery/diagram-design/pull/555",
+          "state": "open",
+          "updated_at": "2026-11-28T12:57:28Z",
+          "created_at": "2026-11-27T20:21:38Z",
+          "is_pull_request": true,
+          "comments": 1
+        }
+      ]
+    },
+    "mvanhorn/last30days-skill": {
+      "recent_updated_items": [
+        {
+          "number": 1662,
+          "html_url": "https://github.com/mvanhorn/last30days-skill/pull/1662",
+          "state": "open",
+          "updated_at": "2026-11-29T15:21:32Z",
+          "created_at": "2026-11-29T15:16:13Z",
+          "is_pull_request": true,
+          "comments": 1
+        },
+        {
+          "number": 1661,
+          "html_url": "https://github.com/mvanhorn/last30days-skill/pull/1661",
+          "state": "open",
+          "updated_at": "2026-11-29T15:17:18Z",
+          "created_at": "2026-11-29T15:15:09Z",
+          "is_pull_request": true,
+          "comments": 1
+        },
+        {
+          "number": 1599,
+          "html_url": "https://github.com/mvanhorn/last30days-skill/pull/1599",
+          "state": "closed",
+          "updated_at": "2026-11-29T13:36:03Z",
+          "created_at": "2026-11-24T08:10:04Z",
+          "is_pull_request": true,
+          "comments": 1
+        },
+        {
+          "number": 1575,
+          "html_url": "https://github.com/mvanhorn/last30days-skill/pull/1575",
+          "state": "closed",
+          "updated_at": "2026-11-29T13:11:04Z",
+          "created_at": "2026-11-24T00:53:33Z",
+          "is_pull_request": true,
+          "comments": 1
+        },
+        {
+          "number": 1413,
+          "html_url": "https://github.com/mvanhorn/last30days-skill/pull/1413",
+          "state": "closed",
+          "updated_at": "2026-11-29T12:30:27Z",
+          "created_at": "2026-11-11T20:56:15Z",
+          "is_pull_request": true,
+          "comments": 1
+        }
+      ]
+    },
+    "google-labs-code/stitch-skills": {
+      "recent_updated_items": [
+        {
+          "number": 121,
+          "html_url": "https://github.com/google-labs-code/stitch-skills/pull/121",
+          "state": "open",
+          "updated_at": "2026-11-29T09:58:52Z",
+          "created_at": "2026-11-29T09:58:52Z",
+          "is_pull_request": true,
+          "comments": 0
+        },
+        {
+          "number": 120,
+          "html_url": "https://github.com/google-labs-code/stitch-skills/pull/120",
+          "state": "open",
+          "updated_at": "2026-11-29T05:08:58Z",
+          "created_at": "2026-11-28T22:38:29Z",
+          "is_pull_request": true,
+          "comments": 0
+        },
+        {
+          "number": 119,
+          "html_url": "https://github.com/google-labs-code/stitch-skills/pull/119",
+          "state": "closed",
+          "updated_at": "2026-11-28T19:39:59Z",
+          "created_at": "2026-11-28T13:43:33Z",
+          "is_pull_request": true,
+          "comments": 0
+        },
+        {
+          "number": 117,
+          "html_url": "https://github.com/google-labs-code/stitch-skills/issues/117",
+          "state": "closed",
+          "updated_at": "2026-11-28T19:37:30Z",
+          "created_at": "2026-11-28T06:35:10Z",
+          "is_pull_request": false,
+          "comments": 0
+        },
+        {
+          "number": 118,
+          "html_url": "https://github.com/google-labs-code/stitch-skills/pull/118",
+          "state": "closed",
+          "updated_at": "2026-11-28T19:37:28Z",
+          "created_at": "2026-11-28T12:14:05Z",
+          "is_pull_request": true,
+          "comments": 1
+        }
+      ]
+    },
+    "toeverything/AFFiNE": {
+      "recent_updated_items": [
+        {
+          "number": 649,
+          "html_url": "https://github.com/toeverything/AFFiNE/pull/649",
+          "state": "closed",
+          "updated_at": "2026-11-29T15:43:04Z",
+          "created_at": "2023-01-01T16:16:05Z",
+          "is_pull_request": true,
+          "comments": 1
+        },
+        {
+          "number": 166,
+          "html_url": "https://github.com/toeverything/AFFiNE/pull/166",
+          "state": "closed",
+          "updated_at": "2026-11-29T15:43:03Z",
+          "created_at": "2022-08-09T13:06:00Z",
+          "is_pull_request": true,
+          "comments": 3
+        },
+        {
+          "number": 215,
+          "html_url": "https://github.com/toeverything/AFFiNE/pull/215",
+          "state": "closed",
+          "updated_at": "2026-11-29T15:43:02Z",
+          "created_at": "2022-08-12T08:33:54Z",
+          "is_pull_request": true,
+          "comments": 3
+        },
+        {
+          "number": 303,
+          "html_url": "https://github.com/toeverything/AFFiNE/pull/303",
+          "state": "closed",
+          "updated_at": "2026-11-29T15:43:00Z",
+          "created_at": "2022-08-21T07:09:22Z",
+          "is_pull_request": true,
+          "comments": 3
+        },
+        {
+          "number": 544,
+          "html_url": "https://github.com/toeverything/AFFiNE/pull/544",
+          "state": "closed",
+          "updated_at": "2026-11-29T15:42:59Z",
+          "created_at": "2022-12-05T15:54:40Z",
+          "is_pull_request": true,
+          "comments": 1
+        }
+      ]
+    },
+    "zhouxiaoka/autoclip": {
+      "recent_updated_items": [
+        {
+          "number": 741,
+          "html_url": "https://github.com/zhouxiaoka/autoclip/pull/741",
+          "state": "open",
+          "updated_at": "2026-11-29T16:11:57Z",
+          "created_at": "2026-11-29T16:11:00Z",
+          "is_pull_request": true,
+          "comments": 1
+        },
+        {
+          "number": 737,
+          "html_url": "https://github.com/zhouxiaoka/autoclip/pull/737",
+          "state": "open",
+          "updated_at": "2026-11-29T16:10:14Z",
+          "created_at": "2026-11-29T12:29:53Z",
+          "is_pull_request": true,
+          "comments": 1
+        },
+        {
+          "number": 740,
+          "html_url": "https://github.com/zhouxiaoka/autoclip/pull/740",
+          "state": "open",
+          "updated_at": "2026-11-29T16:09:52Z",
+          "created_at": "2026-11-29T16:06:33Z",
+          "is_pull_request": true,
+          "comments": 1
+        },
+        {
+          "number": 735,
+          "html_url": "https://github.com/zhouxiaoka/autoclip/pull/735",
+          "state": "open",
+          "updated_at": "2026-11-29T16:09:42Z",
+          "created_at": "2026-11-29T11:28:40Z",
+          "is_pull_request": true,
+          "comments": 1
+        },
+        {
+          "number": 738,
+          "html_url": "https://github.com/zhouxiaoka/autoclip/pull/738",
+          "state": "closed",
+          "updated_at": "2026-11-29T16:06:33Z",
+          "created_at": "2026-11-29T14:06:06Z",
+          "is_pull_request": true,
+          "comments": 3
+        }
+      ]
+    },
+    "SamurAIGPT/llm-wiki-agent": {
+      "recent_updated_items": [
+        {
+          "number": 87,
+          "html_url": "https://github.com/SamurAIGPT/llm-wiki-agent/issues/87",
+          "state": "open",
+          "updated_at": "2026-11-27T06:55:53Z",
+          "created_at": "2026-11-27T06:55:53Z",
+          "is_pull_request": false,
+          "comments": 0
+        },
+        {
+          "number": 86,
+          "html_url": "https://github.com/SamurAIGPT/llm-wiki-agent/pull/86",
+          "state": "open",
+          "updated_at": "2026-10-20T12:40:51Z",
+          "created_at": "2026-10-20T12:40:51Z",
+          "is_pull_request": true,
+          "comments": 0
+        },
+        {
+          "number": 85,
+          "html_url": "https://github.com/SamurAIGPT/llm-wiki-agent/pull/85",
+          "state": "open",
+          "updated_at": "2026-10-08T14:04:06Z",
+          "created_at": "2026-10-08T14:04:00Z",
+          "is_pull_request": true,
+          "comments": 0
+        },
+        {
+          "number": 78,
+          "html_url": "https://github.com/SamurAIGPT/llm-wiki-agent/issues/78",
+          "state": "open",
+          "updated_at": "2026-09-22T06:49:21Z",
+          "created_at": "2026-09-22T06:46:00Z",
+          "is_pull_request": false,
+          "comments": 1
+        },
+        {
+          "number": 77,
+          "html_url": "https://github.com/SamurAIGPT/llm-wiki-agent/issues/77",
+          "state": "open",
+          "updated_at": "2026-09-11T11:43:53Z",
+          "created_at": "2026-08-31T08:58:23Z",
+          "is_pull_request": false,
+          "comments": 2
+        }
+      ]
+    }
+  }
+}
